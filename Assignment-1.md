@@ -3,12 +3,12 @@
 ## Our Technology Stack
 
 * Front End: ReactJS
-* Microservices: Go, Java/SpringBoot, NodeJS
+* Microservices: Python, Java/SpringBoot, NodeJS
 * Database: MongoDB
 
 ## User Stories: 
 
-* User must be able to Login and Register into the application.
+* User must be able to log in and Register into the application.
 * User must be able to view different graphs/images based on his selections.
 
 ## Setup
@@ -16,7 +16,7 @@
 
 ### Running the Front-End (React JS)
 
-1. Install create-react-app npm package globally. This will help to easily run the project and also build the source files easily. Use the following command to install create-react-app
+1. Install a create-react-app npm package globally. This will help to easily run the project and also build the source files easily. Use the following command to install create-react-app
 2. Clone repository with git clone 
 3. cd 
 4. Install dependencies  npm install
@@ -29,7 +29,7 @@
 
 ### Session Management Micro-service in NodeJS
 
-1. Prerequisites:Install Node.js Refer to https://nodejs.org/en/ to install nodejs
+1. Prerequisites: Install Node.js Refer to https://nodejs.org/en/ to install nodejs
 2. Clone repository with git clone
 3. Install node-modules: npm install
 4. 
