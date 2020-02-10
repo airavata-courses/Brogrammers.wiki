@@ -23,13 +23,16 @@
 5. Run the Front-end: npm start
 ***
 
-### Gateway Micro-service with Spring Boot/ Java
+### Gateway Micro-service with Spring Boot/Java
 1. Import As "Existing Maven Project" into the IDE.
 2. Update the Maven project.
 3. Go to pom.xml > right-click > run > maven Build> Enter Goals: clean install > run
 4. Once Build is Successful go to "GatewayApplication.java" > right-click > Run > Run as Spring Boot Application.
  
 ***
+### Database setup for User Management Micro-service
+1. Install MongoDB https://docs.mongodb.com/manual/administration/install-community/
+ 
 
 ### User Management Micro-service with Spring Boot/ Java
 1. Import As "Existing Maven Project" into the IDE.
