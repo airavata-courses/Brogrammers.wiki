@@ -32,8 +32,22 @@
 ***
 ### Database setup for User Management Micro-service
 1. Install MongoDB https://docs.mongodb.com/manual/administration/install-community/
- 
-
+2. Run below commands
+```
+> mongo 
+> use weather_prediction
+> db.createCollection(User,
+   {
+     name: <string>,
+     mobileNumber: <string>,
+     address: <string>,
+     emailID: <string>,
+     password: <string>,
+     status: <string>
+   }
+)
+```
+***
 ### User Management Micro-service with Spring Boot/ Java
 1. Import As "Existing Maven Project" into the IDE.
 2. Update the Maven project.
