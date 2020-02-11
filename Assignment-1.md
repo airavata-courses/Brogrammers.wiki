@@ -56,6 +56,7 @@
 5. Setting up the Database for User Management.>
 ***
 ### Setup RabbitMq
+1. Follow https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-18-04-lts/ for Linux setup
 
 ***
 ### Session Management Micro-service in NodeJS
@@ -68,11 +69,16 @@
 
 
 ***
-### Data Retrieval with nexradaws library in python 
-1. Install nexradaws. Refer to https://pypi.org/project/nexradaws/
+### Python libraries
+1. numpy
+2. boto 
+3. pika
+4. pyart  Reference : https://github.com/ARM-DOE/pyart/wiki/Simple-Install-of-Py-ART-using-Anaconda
+
 ```
 pip install nexradaws
 pip install boto
+pip install pika 
 
 ```
 
