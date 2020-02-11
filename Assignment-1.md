@@ -67,4 +67,12 @@
 5. To run the micro-service: npm start
 
 
+***
+### Data Retrieval with nexradaws library in python 
+1. Install nexradaws. Refer to https://pypi.org/project/nexradaws/
+```
+pip install nexradaws
+pip install boto
+
+```
 
