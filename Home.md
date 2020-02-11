@@ -2,10 +2,10 @@
 
 We present the official Technical Documentation to Team Brogrammers Project- A Weather Data Platform used to access years of data using the <> service for fetching and displaying sensory Information.
 
-The Following links provide more context to what our project aims at, and the various technologies and challenges pertaining its development. 
+The following links provide more context to what our project aims at, and the various technologies and challenges pertaining to its development. 
 # Quick Navigation
 * Project Details
-* Assignment 1 
+[* Assignment 1](https://github.com/airavata-courses/Brogrammers/wiki/Assignment-1) 
 
 # Questions? Talk to us!
 We welcome questions and contributions!
