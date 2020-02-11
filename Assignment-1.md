@@ -36,7 +36,7 @@
 ```
 > mongo 
 > use weather_prediction
-> db.createCollection(User,
+> db.createCollection("User",
    {
      name: <string>,
      mobileNumber: <string>,
