@@ -12,12 +12,9 @@
 * User must be able to view different graphs/images based on his selections.
 
 ## Setup
-***
 
-
-
-
-## IMPORTANT : Before you can start with the steps below clone the repository.
+## IMPORTANT
+Before you can start with the steps below clone the repository.
 git clone <>
 
 ### Running the Front-End (React JS)
