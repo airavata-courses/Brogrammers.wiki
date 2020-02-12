@@ -14,13 +14,16 @@
 ## Setup
 ***
 
-### Running the Front-End (React JS)
 
-1. Install a create-react-app npm package globally. This will help to easily run the project and also build the source files easily. Use the following command to install create-react-app
-2. Clone repository with git clone 
-3. cd 
-4. Install dependencies  npm install
-5. Run the Front-end: npm start
+
+
+## IMPORTANT : Before you can start with the steps below clone the repository.
+git clone <>
+
+### Running the Front-End (React JS)
+1. cd  <>/React_Front_End
+2. Install dependencies  npm install
+3. Run the Front-end: npm start
 ***
 
 ### Gateway Micro-service with Spring Boot/Java
@@ -64,8 +67,7 @@
 1. Prerequisites: Install Node.js Refer to https://nodejs.org/en/ to install nodejs
 2. Clone repository with git clone
 3. Install node-modules: npm install
-4. 
-5. To run the micro-service: npm start
+4. To run the micro-service: npm start
 
 
 ***
@@ -88,6 +90,14 @@ pip install pika
    3. Under Amazon S3 create a new bucket with access public. Refer : https://havecamerawilltravel.com/photographer/how-allow-public-access-amazon-bucket/
 
 ### You are all set to go !!
+
+
+### Issues? Get in touch!
+* ishkumar@iu.edu
+* knikharg@iu.edu
+* arjbhavs@iu.edu
+
+
 
  
 
