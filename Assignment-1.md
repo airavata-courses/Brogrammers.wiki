@@ -21,6 +21,9 @@ git clone <>
 1. cd  <>/React_Front_End
 2. Install dependencies  npm install
 3. Run the Front-end: npm start
+
+![Front End Navigation Tutorial](https://github.com/airavata-courses/Brogrammers/blob/Feature_Gateway_V1/Front_End_Navigation.gif)
+
 ***
 
 ### Gateway Micro-service with Spring Boot/Java
