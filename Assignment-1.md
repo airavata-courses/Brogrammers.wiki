@@ -16,10 +16,12 @@
 
 ## IMPORTANT
 Before you can start with the steps below clone the repository.
-git clone <>
+git clone https://github.com/airavata-courses/Brogrammers.git
+git checkout Release_Assignment1
+***
 
 ### Running the Front-End (React JS)
-1. cd  <>/React_Front_End
+1. cd  /React_Front_End
 2. Install dependencies  npm install
 3. Run the Front-end: npm start
 
@@ -102,3 +104,5 @@ pip install pika
 
  
 
+
+***
