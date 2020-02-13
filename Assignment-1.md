@@ -5,15 +5,17 @@
 * Front End: ReactJS
 * Microservices: Python, Java/SpringBoot, NodeJS
 * Database: MongoDB
-
 ## Architecture 
 ![Architecture](https://github.com/airavata-courses/Brogrammers/blob/Feature_Gateway_V1/Architecture.jpg)
 
+##Functionality Proposed
+* Register New User
+* Login 
+* DashBoard (HomePage)
+* SignOut
+* Storing Activity details As Session
+* Fetching Reflectivity Diagram for Input Date And Radar.
 
-
-Micro-services: 
-
-Front End: Built with React-JS, the front end offers the user the ability to 
 ## User Stories: 
 
 * User must be able to log in and Register into the application.
@@ -30,21 +32,22 @@ Before you can start with the steps below clone the repository.
 
 ### Running the Front-End (React JS)
 1. cd  /React_Front_End
-2. Install dependencies  npm install
-3. Run the Front-end: npm start
+2. Open Terminal for Front-End 
+3. Install dependencies  npm install
+4. Run the Front-end: npm start
 
 ![Front End Navigation Tutorial](https://github.com/airavata-courses/Brogrammers/blob/Feature_Gateway_V1/Front_End_Navigation.gif)
 
 ***
 
 ### Gateway Micro-service with Spring Boot/Java
-1. Import As "Existing Maven Project" into the IDE.
+1. Import As "Existing Maven Project" into the IDE. (Recommended IDE -Eclipse, STS )
 2. Update the Maven project.
 3. Go to pom.xml > right-click > run > maven Build> Enter Goals: clean install > run
 4. Once Build is Successful go to "GatewayApplication.java" > right-click > Run > Run as Spring Boot Application.
  
 ***
-### Database setup for User Management Micro-service
+### Database setup for User Management Micro-service 
 1. Install MongoDB https://docs.mongodb.com/manual/administration/install-community/
 2. Run below commands
 ```
@@ -63,7 +66,7 @@ Before you can start with the steps below clone the repository.
 ```
 ***
 ### User Management Micro-service with Spring Boot/ Java
-1. Import As "Existing Maven Project" into the IDE.
+1. Import As "Existing Maven Project" into the IDE.(Recommended IDE -Eclipse, STS )
 2. Update the Maven project.
 3. Go to pom.xml > right-click > run > maven Build> Enter Goals: clean install > run
 4. Once Build is Successful go to "UserManagementApplication.java" > right-click > Run > Run as Spring Boot Application.
@@ -74,11 +77,12 @@ Before you can start with the steps below clone the repository.
 
 ***
 ### Session Management Micro-service in NodeJS
-
+(Recommended IDE - VS code )
 1. Prerequisites: Install Node.js Refer to https://nodejs.org/en/ to install nodejs
 2. Clone repository with git clone
-3. Install node-modules: npm install
-4. To run the micro-service: npm start
+3. Open Terminal for Session Management 
+4. Install node-modules: npm install
+5. To run the micro-service: npm start
 
 
 ***
@@ -86,7 +90,7 @@ Before you can start with the steps below clone the repository.
 1. numpy
 2. boto 
 3. pika
-4. pyart  Reference : https://github.com/ARM-DOE/pyart/wiki/Simple-Install-of-Py-ART-using-Anaconda
+4. pyart  Reference: https://github.com/ARM-DOE/pyart/wiki/Simple-Install-of-Py-ART-using-Anaconda
 
 ```
 pip install nexradaws
