@@ -5,7 +5,8 @@
 * Front End: ReactJS
 * Microservices: Python, Java/SpringBoot, NodeJS
 * Database: MongoDB
-
+## Architecture 
+![Architecture](https://github.com/airavata-courses/Brogrammers/blob/Feature_Gateway_V1/Architecture.jpg)
 ## User Stories: 
 
 * User must be able to log in and Register into the application.
