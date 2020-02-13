@@ -16,8 +16,9 @@
 
 ## IMPORTANT
 Before you can start with the steps below clone the repository.
-git clone https://github.com/airavata-courses/Brogrammers.git
-git checkout Release_Assignment1
+* git clone https://github.com/airavata-courses/Brogrammers.git
+* git checkout Release_Assignment1
+
 ***
 
 ### Running the Front-End (React JS)
