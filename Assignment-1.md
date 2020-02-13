@@ -8,7 +8,9 @@
 ## Architecture 
 ![Architecture](https://github.com/airavata-courses/Brogrammers/blob/Feature_Gateway_V1/Architecture.jpg)
 
-##Functionality Proposed
+
+
+## Functionality Proposed:
 * Register New User
 * Login 
 * DashBoard (HomePage)
