@@ -107,14 +107,14 @@ pip install pika
 
 ****
 ### Run Data Retrieval, Run Model Execution, Run Post Analysis 
-cd Data_Retrieval
-python DataRetrieval.py
+* cd Data_Retrieval
+* python DataRetrieval.py
 
-cd Model_Execution
-python ModelExecution.py
+* cd Model_Execution
+* python ModelExecution.py
 
-cd Post_Analysis 
-python PostAnalysis.py
+* cd Post_Analysis 
+* python PostAnalysis.py
 
 ****
 ###  AWS Account to access Nexrad Data.
