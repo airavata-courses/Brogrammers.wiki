@@ -107,7 +107,15 @@ pip install pika
 ###  AWS Account to access Nexrad Data.
    1. Create an AWS account if you do not have one, it is free. https://aws.amazon.com/
    2. Follow the instructions Step 1. to generate your own AWS_ACCESS_KEY_ID and AWSSecretKey. Copy paste the values of these in PostAnalysis.py file
-   3. Under Amazon S3 create a new bucket with access public. Refer : https://havecamerawilltravel.com/photographer/how-allow-public-access-amazon-bucket/
+   3. Under Amazon S3 create a new bucket with access public. Name the bucket **ads-plots** Refer : https://havecamerawilltravel.com/photographer/how-allow-public-access-amazon-bucket/
+
+****
+### References
+https://nexradaws.readthedocs.io/en/latest/Tutorial.html
+
+https://www.ncdc.noaa.gov/data-access/radar-data/nexrad
+
+
 
 ### You are all set to go !!
 
