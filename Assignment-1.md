@@ -109,6 +109,22 @@ pip install pika
    2. Follow the instructions Step 1. to generate your own AWS_ACCESS_KEY_ID and AWSSecretKey. Copy paste the values of these in PostAnalysis.py file
    3. Under Amazon S3 create a new bucket with access public. Name the bucket **ads-plots** Refer : https://havecamerawilltravel.com/photographer/how-allow-public-access-amazon-bucket/
 
+The Reflexivity form in the Dashboard is synchronized to fetch different radar options. 
+Simply add a four digit code out of any of these:
+KAMA
+KAMX	
+KAPX	
+KARX	
+KATX	
+KBBX	
+KBGM	
+KBHX	
+KBIS	
+KBLX	
+KBMX	
+KBOX	
+KBRO 
+
 ****
 ### References
 https://nexradaws.readthedocs.io/en/latest/Tutorial.html
