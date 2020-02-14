@@ -36,7 +36,7 @@ Before you can start with the steps below clone the repository.
 ***
 
 ### Running the Front-End (React JS)
-1. cd  /React_Front_End
+1. cd  /Front_End_React
 2. Open Terminal for Front-End 
 3. Install dependencies  npm install
 4. Run the Front-end: npm start
