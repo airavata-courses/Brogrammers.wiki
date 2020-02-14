@@ -104,6 +104,18 @@ pip install boto
 pip install pika 
 
 ```
+
+****
+### Run Data Retrieval, Run Model Execution, Run Post Analysis 
+cd Data_Retrieval
+python DataRetrieval.py
+
+cd Model_Execution
+python ModelExecution.py
+
+cd Post_Analysis 
+python PostAnalysis.py
+
 ****
 ###  AWS Account to access Nexrad Data.
    1. Create an AWS account if you do not have one, it is free. https://aws.amazon.com/
@@ -112,19 +124,21 @@ pip install pika
 
 The Reflexivity form in the Dashboard is synchronized to fetch different radar options. 
 Simply add a four digit code out of any of these:
-KAMA
-KAMX	
-KAPX	
-KARX	
-KATX	
-KBBX	
-KBGM	
-KBHX	
-KBIS	
-KBLX	
-KBMX	
-KBOX	
-KBRO 
+
+* KAMX	
+* KAPX	
+* KARX	
+* KATX	
+* KBBX	
+* KBGM	
+* KBHX	
+* KBIS	
+* KBLX	
+* KBMX	
+* KBOX	
+* KBRO 
+
+Make sure your date is of any day except today's date !
 
 ****
 ### References
