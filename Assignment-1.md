@@ -52,6 +52,14 @@ Before you can start with the steps below clone the repository.
 4. Once Build is Successful go to "GatewayApplication.java" > right-click > Run > Run as Spring Boot Application.
  
 ***
+
+### User Management Micro-service with Spring Boot/ Java
+1. Import As "Existing Maven Project" into the IDE.(Recommended IDE -Eclipse, STS )
+2. Update the Maven project.
+3. Go to pom.xml > right-click > run > maven Build> Enter Goals: clean install > run
+4. Once Build is Successful go to "UserManagementApplication.java" > right-click > Run > Run as Spring Boot Application.
+5. Setting up the Database for User Management.>
+***
 ### Database setup for User Management Micro-service 
 1. Install MongoDB https://docs.mongodb.com/manual/administration/install-community/
 2. Run below commands
@@ -69,13 +77,6 @@ Before you can start with the steps below clone the repository.
    }
 )
 ```
-***
-### User Management Micro-service with Spring Boot/ Java
-1. Import As "Existing Maven Project" into the IDE.(Recommended IDE -Eclipse, STS )
-2. Update the Maven project.
-3. Go to pom.xml > right-click > run > maven Build> Enter Goals: clean install > run
-4. Once Build is Successful go to "UserManagementApplication.java" > right-click > Run > Run as Spring Boot Application.
-5. Setting up the Database for User Management.>
 ***
 ### Setup RabbitMq
 1. Follow https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-18-04-lts/ for Linux setup
