@@ -8,6 +8,9 @@
 ## Architecture 
 ![Architecture](https://github.com/airavata-courses/Brogrammers/blob/Feature_Gateway_V1/Architecture.jpg)
 
+## Bugs 
+Weak User Athentication
+No private Routes
 
 
 ## Functionality Proposed:
