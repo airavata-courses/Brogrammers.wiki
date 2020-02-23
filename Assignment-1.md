@@ -66,16 +66,7 @@ Before you can start with the steps below clone the repository.
 ```
 > mongo 
 > use weather_prediction
-> db.createCollection("User",
-   {
-     name: <string>,
-     mobileNumber: <string>,
-     address: <string>,
-     emailID: <string>,
-     password: <string>,
-     status: <string>
-   }
-)
+> db.createCollection("User")
 ```
 ***
 ### Setup RabbitMq
