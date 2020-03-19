@@ -4,7 +4,7 @@ We present the official Technical Documentation to Team Brogrammers Project- A W
 
 The following links provide more context to what our project aims at, and the various technologies and challenges pertaining to its development. 
 # Quick Navigation
-* Project Details
+### Project Details
 
 [Assignment 1](https://github.com/airavata-courses/Brogrammers/wiki/Assignment-1) 
 
