@@ -6,6 +6,7 @@ The following links provide more context to what our project aims at, and the va
 # Quick Navigation
 * Project Details
 [Assignment 1](https://github.com/airavata-courses/Brogrammers/wiki/Assignment-1) 
+[Assignment 2](https://github.com/airavata-courses/Brogrammers/wiki/Assignment-2) 
 
 # Questions? Talk to us!
 We welcome questions and contributions!
