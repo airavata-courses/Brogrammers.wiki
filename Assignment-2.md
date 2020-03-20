@@ -31,11 +31,55 @@ First, make sure you have cloned the project are in the Brogrammers directory. N
 If you'd like to follow the steps through Horizon, please visit  this link  [this link](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/44826638/Using+the+OpenStack+Horizon+GUI+Interface)for directions. Here's the list of commands to follow for command line : 
 
 1. Create a security group that will enable inbound ping & SSH:  
-`openstack security group create --description "ssh & icmp enabled" Brogrammers-group`  
-`openstack security group rule create --protocol tcp --dst-port 22:22 --remote-ip 0.0.0.0/0 Brogrammers-group`  
-`openstack security group rule create --protocol icmp Brogrammers-group`  
-If you have an SSH key upload id_rsa & id_rsa.pub to nova : `cd ~/.ssh`  
+`openstack security group create --description "ssh & icmp enabled" your_selection`  
+`openstack security group rule create --protocol tcp --dst-port 22:22 --remote-ip 0.0.0.0/0 your_selection`  
+`openstack security group rule create --protocol icmp your_selection`  
+If you have an SSH key upload id_rsa & id_rsa.pub to nova :   
+`cd ~/.ssh`  
 `openstack keypair create --public-key id_rsa.pub key_re`  
+
+Create a private network  
+`openstack network create your_selection_net`  
+
+Create a subnet within the private network space  
+`openstack subnet create --network your_selection_net_net --subnet-range 10.0.0.0/24 your_selection_net_subnet` 
+
+Create a router  
+`openstack router create your_selection_router`
+
+Connect the newly created subnet to the router  
+`openstack router add subnet $your_selection_router your_selection_subnet`
+
+Connect the router to the gateway named "public"  
+`openstack router set --external-gateway public your_selection_router`
+
+Verify that the router has been connected to the gateway  
+`openstack router show your_selection_router`  
+
+### Create and boot an instance 
+Make sure your SSH keyname matches.
+your_selection_instance is the name of the instance; make it something meaningful for you.
+`openstack server create your_selection_master \
+--flavor m1.tiny \
+--image IMAGE-NAME \
+--key-name key_re \
+--security-group your_selection-group \
+--nic net-id=your_selection_net`  
+
+Create a public IP address for an instance
+`openstack floating ip create public`
+
+Add that public IP address with that instance  
+`penstack server add floating ip ${OS_USERNAME}-api-U-1 your.ip.number.here`
+
+
+
+
+
+
+
+ 
+
 
 
 
