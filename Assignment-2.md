@@ -21,8 +21,8 @@ Each new build inside docker hub deploys the image into Kubernetes cluster.
 * Trigger to jenkins job to build the jenkins file 
 * Runs preliminary tests
 * If passed, publish to docker hub 
-* Build Kubernetes pods from docker hub
-
+* Build Kubernetes pods from docker hub  
+Our Website is Deployed at : http://149.165.170.140:30030/
 ***
 ## Getting Started
 
@@ -70,28 +70,7 @@ Create a public IP address for an instance
 `openstack floating ip create public`
 
 Add that public IP address with that instance  
-`penstack server add floating ip ${OS_USERNAME}-api-U-1 your.ip.number.here`
-
-
-
-
-
-
-
- 
-
-
-
-
-* Our Website is Deployed at : http://149.165.170.140:30030/
-* Gateway: 
-* Session Management : 
-* User Management :
-* Data Retrieval :
-* Post Analysis :
-* Model Execution:
-  
-## Test Jenkins Trigger
+`openstack server add floating ip ${OS_USERNAME}-api-U-1 your.ip.number.here`
 
 1. Access our Jenkins 
 * http://149.165.170.152:8080/
@@ -106,4 +85,13 @@ Add that public IP address with that instance
 * Dockerized-User-Management
 * Dockerized_Post_Analysis
 * Dockerized_Model_execution
+
+
+
+
+
+
+ 
+
+
 
