@@ -72,7 +72,7 @@ Create a public IP address for an instance
 Add that public IP address with that instance  
 `openstack server add floating ip ${OS_USERNAME}-api-U-1 your.ip.number.here`
 
-##  Access our Jenkins
+##  Access Jenkins
 You can access our jenkins via  http://149.165.170.152:8080/
 * Username : brogrammer   
 * Passsword : brogrammer   
