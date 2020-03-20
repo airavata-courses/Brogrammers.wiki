@@ -72,12 +72,12 @@ Create a public IP address for an instance
 Add that public IP address with that instance  
 `openstack server add floating ip ${OS_USERNAME}-api-U-1 your.ip.number.here`
 
-1. Access our Jenkins 
-* http://149.165.170.152:8080/
-* Username : brogrammer 
-* Passsword : brogrammer 
+##  Access our Jenkins
+You can access our jenkins via  http://149.165.170.152:8080/
+* Username : brogrammer   
+* Passsword : brogrammer   
 
-2. Test deployment on commit. Commit to any of the following branches and monitor deployment on Jenkins dashboard. 
+Test deployment on commit. Commit to any of the following branches and monitor deployment on Jenkins dashboard.   
 * Dockerized-Gateway-API
 * Dockerized-Front-End
 * Dockerized-Data-Retrieval
