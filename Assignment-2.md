@@ -16,7 +16,7 @@ Each new build inside docker hub deploys the image into Kubernetes cluster.
 ![Architecture](https://github.com/airavata-courses/Brogrammers/blob/master/Figure_A2.png)
 
 ***
-
+## Flow
 * Push commit to github repository 
 * Trigger to jenkins job to build the jenkins file 
 * Runs preliminary tests
@@ -24,6 +24,20 @@ Each new build inside docker hub deploys the image into Kubernetes cluster.
 * Build Kubernetes pods from docker hub
 
 ***
+## Getting Started
+
+Deploy Open Stack API 
+First, make sure you have cloned the project are in the Brogrammers directory. Now, we will start the project setup sequentially.
+If you'd like to follow the steps through Horizon, please visit  this link  [this link](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/44826638/Using+the+OpenStack+Horizon+GUI+Interface)for directions. Here's the list of commands to follow for command line : 
+
+1. Create a security group that will enable inbound ping & SSH:  
+`openstack security group create --description "ssh & icmp enabled" Brogrammers-group`
+`openstack security group rule create --protocol tcp --dst-port 22:22 --remote-ip 0.0.0.0/0 Brogrammers-group`
+`openstack security group rule create --protocol icmp Brogrammers-group`
+If you have an SSH key upload id_rsa & id_rsa.pub to nova : `cd ~/.ssh`
+`openstack keypair create --public-key id_rsa.pub key_re`
+
+
 
 * Our Website is Deployed at : http://149.165.170.140:30030/
 * Gateway: 
