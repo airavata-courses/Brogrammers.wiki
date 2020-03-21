@@ -87,6 +87,10 @@ Test deployment on commit. Commit to any of the following branches and monitor d
 * Dockerized_Model_execution
 
 
+## Kubernetes Fault Tolerance
+![Faulttolerance](https://github.com/airavata-courses/Brogrammers/blob/JMeter/Fault_Tolerance.png)
+
+
 
 
 
