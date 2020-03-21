@@ -1,5 +1,6 @@
 ## Milestones  
 * Dockerized all Microservices 
+* Establish Communication Over RabbitMQ over the Kubernetes Cluster
 * CI/CD Through Jenkins
 * Kubernetes Master-Slave integration
 * Load Testing using JMeter
@@ -7,22 +8,22 @@
 
 ***
 
-Our first step was to create dockerized versions of each micro-service. After that, we integrated all micro services to be continuously deployed using Jenkins 
+Our first step was to create dockerized versions of each micro-service. After that, we integrated all microservices to be continuously deployed using Jenkins 
 Thus, Jenkins provided continuous deployment by pushing every new git commit into docker hub ( docker registry) 
-Continuous deployment was achieved via ssh-ing into our kubectl pod through the jenkins pipeline.
-Each new build inside docker hub deploys the image into Kubernetes cluster.
+Continuous deployment was achieved via ssh-ing into our kubectl pod through the Jenkins pipeline.
+Each new build inside the docker hub deploys the image into the Kubernetes cluster.
 
 ## Architecture 
 ![Architecture](https://github.com/airavata-courses/Brogrammers/blob/master/Figure_A2.png)
 
 ***
 ## Flow
-* Push commit to github repository 
-* Trigger to jenkins job to build the jenkins file 
+* Push commit to Github repository 
+* Trigger to Jenkins job to build the Jenkins file 
 * Runs preliminary tests
 * If passed, publish to docker hub 
 * Build Kubernetes pods from docker hub  
-Our Website is Deployed at : http://149.165.170.140:30030/
+Our Website is Deployed at http://149.165.170.140:30030/
 ***
 ## Getting Started
 
@@ -57,7 +58,7 @@ Verify that the router has been connected to the gateway
 `openstack router show your_selection_router`  
 
 ### Create and boot an instance 
-Make sure your SSH keyname matches.
+Make sure your SSH key name matches.
 your_selection_instance is the name of the instance; make it something meaningful for you.
 `openstack server create your_selection_master \
 --flavor m1.tiny \
@@ -74,10 +75,10 @@ Add that public IP address with that instance
 
 ##  Access Jenkins
 You can access our jenkins via  http://149.165.170.152:8080/
-* Username : brogrammer   
-* Passsword : brogrammer   
+* Username: brogrammer   
+* Password: brogrammer   
 
-Test deployment on commit. Commit to any of the following branches and monitor deployment on Jenkins dashboard.   
+Test deployment on commit. Commit to any of the following branches and monitor deployment on the Jenkins dashboard.   
 * Dockerized-Gateway-API
 * Dockerized-Front-End
 * Dockerized-Data-Retrieval
