@@ -27,7 +27,7 @@ Our Website is Deployed at http://149.165.170.140:30030/
 ***
 ## Getting Started
 
-Deploy Open Stack API 
+If you would like to Deploy the Open Stack API 
 First, make sure you have cloned the project are in the Brogrammers directory. Now, we will start the project setup sequentially.
 If you'd like to follow the steps through Horizon, please visit [this link](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/44826638/Using+the+OpenStack+Horizon+GUI+Interface)for directions. Here's the list of commands to follow for command line : 
 
@@ -73,7 +73,26 @@ Create a public IP address for an instance
 Add that public IP address with that instance  
 `openstack server add floating ip ${OS_USERNAME}-api-U-1 your.ip.number.here`
 
+
+### SSH into the master instance 
+SSH into the master instance using the following command :
+
+`ssh -i brogrammers.pem ubuntu@149.165.170.140`   
+
+To see your pods : 
+`kubectl get pods`  
+
+To see your Deployments:   
+`kubectl get Depoyments`
+
+To delete a deployment 
+`kubectl delete deployment <deployment-name>`
+
+You can then proceed to the Jenkins deployment.
 ##  Access Jenkins
+Pre-requisite: Clone out repository to begin with: 
+`git clone https://github.com/airavata-courses/Brogrammers.git`  
+
 You can access our jenkins via  http://149.165.170.152:8080/
 * Username: brogrammer   
 * Password: brogrammer   
