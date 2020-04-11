@@ -21,10 +21,10 @@ Implementation of audit log of application releases with Service Mesh with Prome
 ### Phase 3
 Integration and performance testing like A/B testing, and staged roll-outs with percentage-based traffic splits. Additionally, performing load testing to check for bottlenecks.
 
-### Links to communication
+## Links to communication
 https://markmail.org/message/maqdga563r3pq2lh
 
-### References 
+## References 
 
 https://github.com/istio/tools/blob/3ac7ab40db8a0d595b71f47b8ba246763ecd6213/perf/README.md
 https://istio.io/blog/2019/performance-best-practices/
