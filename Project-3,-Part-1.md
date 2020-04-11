@@ -12,13 +12,13 @@ To address our concerns, service Mesh comes to the rescue. It handles this compl
 
 * For testing it is important to test not only the performance in terms of requests per second but also against an increasing number of concurrent connections, since in the real world, high throughput traffic comes from multiple clients. 
 
-# Phase 1
+### Phase 1
 Blueprint plan of global service topology.Analysis of different service mesh technologies like Istio, Linkerd, Consul and picking one that is best suited for our application. Implementation of the selected service mesh technology on top of Kubernetes.
 
-# Phase 2
+### Phase 2
 Implementation of audit log of application releases with Service Mesh with Prometheus/Grafana.Incorporate security with the help of various Authorization features of the Service Mesh.
 
-# Phase 3
+### Phase 3
 Integration and performance testing like A/B testing, and staged roll-outs with percentage-based traffic splits. Additionally, performing load testing to check for bottlenecks.
 
 ### Links to communication
