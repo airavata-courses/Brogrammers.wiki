@@ -18,10 +18,10 @@ Blueprint plan of global service topology.Analysis of different service mesh tec
 ### Phase 2
 Implementation of audit log of application releases with Service Mesh with Prometheus/Grafana.Incorporate security with the help of various Authorization features of the Service Mesh.
 
-### Phase 3
+## Phase 3
 Integration and performance testing like A/B testing, and staged roll-outs with percentage-based traffic splits. Additionally, performing load testing to check for bottlenecks.
 
-### Links to communication
+## Links to communication
 https://markmail.org/message/maqdga563r3pq2lh
 
 ## References 
