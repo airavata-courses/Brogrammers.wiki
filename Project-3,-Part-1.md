@@ -2,7 +2,7 @@
 Currently, though our application is deployed on a Kubernetes cluster, which provides in-built capabilities to handle load balancing, we do experience unexpected failures. While developing our microservice architecture and debugging relevant issues we observed that the majority of our time was spent localizing or understanding a problem rather than actually fixing it. Plain Vanilla cluster implementation makes it difficult to troubleshoot Slow/No response and of Services which drove us to dive deeper into Service Mesh implementation on top of Kubernetes.
 
 ## Proposed solution
-To address our concerns, service Mesh comes to the rescue. It handles this complexity by dividing the application into Control Plane and Data Plane. Instead building the necessary functionalities like logging, routing, configuration etc. into every microservice, we centralize it in a component - ‘service proxy’
+To address our concerns, Service Mesh comes to the rescue. It handles this complexity by dividing the application into Control Plane and Data Plane. Instead building the necessary functionalities like logging, routing, configuration etc. into every microservice, we centralize it in a component - ‘service proxy’
 
 ## Implementation plan
 
