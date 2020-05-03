@@ -39,10 +39,19 @@ In the application, We observed, our requests to the gateway from the front end 
 * Here we have added the latency of 7 seconds in 50% of the calls.
 * The main moto of the implementation is to achieve more reliability by inserting a small amount of delay in the HTTP calls.
 
- 
+3. Timeout Limits - 
+* What if, instead of allowing everything in our application to be forced to wait when one microservice is slow, we instead just canceled the request after a certain amount of time and moved on? 
+* In the real world, an application faces most failures due to timeouts. It can be because of more load on the application or any other latency in serving the request. Your application should have proper timeouts defined, before declaring any request as "Failed"
+* Wait only for N seconds before failing and giving up.
+
+### Conclusion -
+
+* With the Implementation of chaos engineering, we can increase the stability of the application
+* Fault injection is a testing method to introduce errors into your microservice architecture to ensure it can withstand the error conditions.
 
 
-We used the isio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
+
+We used the istio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
 
 
 
