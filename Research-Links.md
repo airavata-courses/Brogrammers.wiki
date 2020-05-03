@@ -19,4 +19,4 @@
 1. https://www.bennettnotes.com/post/challenges-using-istio/
 
 ### Misc:
-https://docs.flagger.app/tutorials/istio-progressive-delivery
+1. https://docs.flagger.app/tutorials/istio-progressive-delivery
