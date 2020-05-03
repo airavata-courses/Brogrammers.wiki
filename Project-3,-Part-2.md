@@ -10,6 +10,29 @@
 There exist many new open-source services that can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second, etc. Meshery was one of them and we decided to use it in order to compare the analysis of service meshes with observable statistics. 
 After installing Isito onto our Kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
+## Phase 1 - Bench-marking service meshes
+### Hypothesis:
+There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
+
+Implementation Methodology 
+mplementation: 
+Service mesh 
+1. Go to http://149.165.170.140:31986/  to access our Meshery dashboard 
+2. Go into performance test, choose service mesh 
+3. Add the url http://149.165.170.140:30030 
+4. Add the Time in seconds 
+5. In performance, you can see the result of our applying various service mesh architectures into out kubernetes cluster
+Select the ones you'd like to compare and click on the double arrow icon to compare performance results 
+Assess your service mesh configuration against deployment and operational best practices with Meshery's configuration validator.
+
+Analysis: 
+By using the power of this open source software we were able to virtually deploy both Linkerd and Istios onto our cluster. 
+
+
+
+
+***
+
 ## Phase 3 - Chaos Engineering 
 ### Hypothesis: 
 We know that when a certain microservice fails, or the front-end crashes, it means we can't access our website. Our service is down. 
