@@ -8,7 +8,17 @@ A Micro-service architecture service serves to solve many issues however it's im
 There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
 After installing Isito onto our kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
-Our third phase included studying our application and applying chaos engineering into its dimensionality. The intent was to help us recognize and learn about how our API Calls  responds to failures and find ways to make the entire system more reliable by adding >>> 
+## Phase 3 - Chaos Engineering 
+# Problem Statement- Our third phase included studying our application and applying chaos engineering into its dimensionality. The intent was to help us recognize and learn about how our API Calls  responds to failures and find ways to make the entire system more reliable by adding >>> 
+
+
+
+How we came about our hypothesis: 
+We know that when a certain microservice fails, or the front-end crashes, it means we can't access our website. Our service is down. 
+As micro-service based architecture can create uncertainty in resolving the issue.
+As issues are bound to occur but detecting the root cause becomes important as well. And without detecting the actual problem it’s hard to resolve the issue.
+Hence in order to expect what actually happens, we decided to go ahead and apply Chaos engineering into our model. 
+
 
 We used the isio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
 
