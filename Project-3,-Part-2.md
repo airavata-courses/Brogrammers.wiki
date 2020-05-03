@@ -33,7 +33,12 @@ In the application, We observed, our requests to the gateway from the front end 
 * When the HTTP calls come to the gateway, and it fails, Here the virtual service retries the same call for 5 times till we get response code 200 for a successful call.
 * With the use of retry virtual service on the gateway microservice, we observed the more successful calls than before.
 * To specify the stats, earlier the login call was working with a minimum of 3 tries. Now with the implementation of this virtual service, the Application seems to be more stable.
-  
+
+2. Delays - 
+* when request-responses to a downstream system get slower, We can handle such calls by inserting the latency experiments and increase the reliability of the system.
+* Here we have added the latency of 7 seconds in 50% of the calls.
+* The main moto of the implementation is to achieve more reliability by inserting a small amount of delay in the HTTP calls.
+
  
 
 
