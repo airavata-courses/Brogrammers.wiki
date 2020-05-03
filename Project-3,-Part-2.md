@@ -11,7 +11,7 @@ There exist many new open-source services that can interactively interpret the v
 After installing Isito onto our Kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
 ## Phase 3 - Chaos Engineering 
-### How we came about our hypothesis: 
+### Hypothesis: 
 We know that when a certain microservice fails, or the front-end crashes, it means we can't access our website. Our service is down. 
 As micro-service based architecture can create uncertainty in resolving the issue.
 As issues are bound to occur but detecting the root cause becomes important as well. And without detecting the actual problem it’s hard to resolve the issue.
