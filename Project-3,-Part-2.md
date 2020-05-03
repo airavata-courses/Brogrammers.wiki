@@ -1,9 +1,11 @@
 ## Problem Statement 
 A Micro-service architecture service architecture serves to solve many issues however it's imperative to dive into the capabilities that a service mesh can offer. Our Problem statement is three fold. Our research included studying intensively about how micro-services can reduce the operational complexity of micro services. 
-There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc.Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
+
+## Methodology 
+There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
 After installing Isito onto our kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
-Our third phase included studying our application and applying chaos engineering into its dimensionality. The intent is to help us recognize and learn about how our API Calls  responds to failures and find ways to make the entire system more reliable by adding >>> 
+Our third phase included studying our application and applying chaos engineering into its dimensionality. The intent was to help us recognize and learn about how our API Calls  responds to failures and find ways to make the entire system more reliable by adding >>> 
 
 We used the isio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
 
