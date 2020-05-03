@@ -25,18 +25,18 @@ Istio lets you inject errors at the HTTP layer instead of delaying the packets o
 Here we implemented the following virtual services. Each one serves its own purpose of providing more stability to the application. And create a more reliable microservice-based Structure. Using the following three virtual services we have tried to minimize the flaws that we observed while working on the application.
 In the application, We observed, our requests to the gateway from the front end were failing more often. To handle the issue we implemented 3 virtual services,
 
-1. Retry -
+1. Retry 
 * Sometimes random problems cause a site to throw a 503 error and then the site works normally when you retry the connection moments later.
 * When the HTTP calls come to the gateway, and it fails, Here the virtual service retries the same call for 5 times till we get response code 200 for a successful call.
 * With the use of retry virtual service on the gateway microservice, we observed the more successful calls than before.
 * To specify the stats, earlier the login call was working with a minimum of 3 tries. Now with the implementation of this virtual service, the Application seems to be more stable.
 
-2. Delays - 
+2. Delays 
 * when request-responses to a downstream system get slower, We can handle such calls by inserting the latency experiments and increase the reliability of the system.
 * Here we have added the latency of 7 seconds in 50% of the calls.
-* The main moto of the implementation is to achieve more reliability by inserting a small amount of delay in the HTTP calls.
+* The main motivation of the implementation is to achieve more reliability by inserting a small amount of delay in the HTTP calls.
 
-3. Timeout Limits - 
+3. Timeout Limits  
 * What if, instead of allowing everything in our application to be forced to wait when one microservice is slow, we instead just canceled the request after a certain amount of time and moved on? 
 * In the real world, an application faces most failures due to timeouts. It can be because of more load on the application or any other latency in serving the request. Your application should have proper timeouts defined, before declaring any request as "Failed"
 * Wait only for N seconds before failing and giving up.
