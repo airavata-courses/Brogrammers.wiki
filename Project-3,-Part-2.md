@@ -1,6 +1,9 @@
 ## Problem Statement 
 A Micro-service architecture service architecture serves to solve many issues however it's imperative to dive into the capabilities that a service mesh can offer. Our Problem statement is three fold. Our research included studying intensively about how micro-services can reduce the operational complexity of micro services. 
 
+**Differences from Initial Problem Statement**: Our [initial problem statement ](https://github.com/airavata-courses/Brogrammers/wiki/Project-3,-Part-1) stated the outcomes of deploying service mesh on our application and did not speak about the actual pressure points faced when deploying a micro-service architecture, research supporting how to fix them and a comparative analysis of technologies. Our Initial project proposal spoke about comparing service mesh’s and picking the best one. However, simply reading about the architecture would not solve our problem. We propose a solution that provides viable statistics onto your application by bench-marking statistics of service meshes. Even though our project proposal has not digressed from the initial plan we have now provides substantiate insights into service mesh deployment and therefore, bolstered our proposal’s cause.
+
+
 ## Methodology 
 There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
 After installing Isito onto our kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
@@ -9,7 +12,6 @@ Our third phase included studying our application and applying chaos engineering
 
 We used the isio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
 
-**Differences from Initial Problem Statement**: Our [initial problem statement ](https://github.com/airavata-courses/Brogrammers/wiki/Project-3,-Part-1) stated the outcomes of deploying service mesh on our application and did not speak about the actual pressure points faced when deploying a micro-service architecture, research supporting how to fix them and a comparative analysis of technologies. Our Initial project proposal spoke about comparing service mesh’s and picking the best one. However, simply reading about the architecture would not solve our problem. We propose a solution that provides viable statistics onto your application by bench-marking statistics of service meshes. Even though our project proposal has not digressed from the initial plan we have now provides substantiate insights into service mesh deployment and therefore, bolstered our proposal’s cause.
 
 
 ## Team Member Contributions
