@@ -5,7 +5,7 @@ A Micro-service architecture service serves to solve many issues however it's im
 
 
 ## Methodology 
-There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
+There exist many new open-source services that can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second, etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
 After installing Isito onto our kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
 ## Phase 3 - Chaos Engineering 
@@ -14,11 +14,27 @@ Our third phase included studying our application and applying chaos engineering
 
 
 
-How we came about our hypothesis: 
+### How we came about our hypothesis: 
 We know that when a certain microservice fails, or the front-end crashes, it means we can't access our website. Our service is down. 
 As micro-service based architecture can create uncertainty in resolving the issue.
 As issues are bound to occur but detecting the root cause becomes important as well. And without detecting the actual problem it’s hard to resolve the issue.
 Hence in order to expect what actually happens, we decided to go ahead and apply Chaos engineering into our model. 
+The Istio service mesh on your Kubernetes cluster(s) can give you more control and observability over network traffic. But, it can also help you break things
+Chaos engineering is a term coined at Netflix, and it can be boiled down to breaking your systems in production and designing solutions to remediate the side effects before things have a chance to break unexpectedly. 
+
+Chaos Engineering is a practice to intentionally introduce faults and failures into your microservice architecture to test the resilience and stability of your system. 
+Istio lets you inject errors at the HTTP layer instead of delaying the packets or killing the pods at the network layer.
+
+Here we implemented the following virtual services. Each one serves its own purpose of providing more stability to the application. And create a more reliable microservice-based Structure. Using the following three virtual services we have tried to minimize the flaws that we observed while working on the application.
+In the application, We observed, our requests to the gateway from the front end were failing more often. To handle the issue we implemented 3 virtual services,
+
+1. Retry -
+* Sometimes random problems cause a site to throw a 503 error and then the site works normally when you retry the connection moments later.
+* When the HTTP calls come to the gateway, and it fails, Here the virtual service retries the same call for 5 times till we get response code 200 for a successful call.
+* With the use of retry virtual service on the gateway microservice, we observed the more successful calls than before.
+* To specify the stats, earlier the login call was working with a minimum of 3 tries. Now with the implementation of this virtual service, the Application seems to be more stable.
+  
+ 
 
 
 We used the isio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
