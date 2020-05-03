@@ -9,7 +9,8 @@ There exist many new open source services which can interactively interpret the 
 After installing Isito onto our kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
 ## Phase 3 - Chaos Engineering 
-# Problem Statement- Our third phase included studying our application and applying chaos engineering into its dimensionality. The intent was to help us recognize and learn about how our API Calls  responds to failures and find ways to make the entire system more reliable by adding >>> 
+### Problem Statement- 
+Our third phase included studying our application and applying chaos engineering into its dimensionality. The intent was to help us recognize and learn about how our API Calls  responds to failures and find ways to make the entire system more reliable by adding >>> 
 
 
 
