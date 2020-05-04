@@ -30,6 +30,20 @@ Assess your service mesh configuration against deployment and operational best p
 
 Analysis: 
 By using the power of this open source software we were able to virtually deploy both Linkerd and Istios onto our cluster. 
+We were able to provide some statistics using Meshery and generate performance Histograms:
+![LinkerD](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/LinkerD_Stats.png)
+![https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/Istios_Stats.png](Istios)
+
+### Analysis
+We compared the performance of Linkerd and Istios on our application 
+Istios proved to produce less time delay and latencies on an average and performed better with an average max throughput of 0.0912 as compared to linkerd’s 0.134.
+Meshery also allows one to download a statisical [xml](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/Istios_Stats.png) format to parse the data and add it to any external graphs needed. 
+
+### Learning Outcomes
+1. Meshery or a similar software can be successfully used inside a cluster for users to derive important statistics regarding different types of service mesh’s. 
+2.A real time application like this is much more explicitly defined than simple comparing the broad term advantages and disadvantages of each service mesh. 
+3. One can test their service mesh by increasing the number of hits and requests per seconds and the total time an application workload is hit. 
+
 
 ***
 
@@ -88,7 +102,7 @@ In the application, We observed, our requests to the gateway from the front end 
 * In the real world, an application faces most failures due to timeouts. It can be because of more load on the application or any other latency in serving the request. Your application should have proper timeouts defined, before declaring any request as "Failed"
 * Wait only for N seconds before failing and giving up.
 
-### Conclusion -
+### Learning Outcomes 
 
 * With the Implementation of chaos engineering, we can increase the stability of the application
 * Fault injection is a testing method to introduce errors into your microservice architecture to ensure it can withstand the error conditions.
