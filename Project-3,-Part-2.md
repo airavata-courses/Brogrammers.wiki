@@ -95,7 +95,7 @@ In the application, We observed, our requests to the gateway from the front end 
 We used the istio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
 
 ## Research and References 
-[Link ](https://github.com/airavata-courses/Brogrammers/wiki/Research-Links)
+[Research Links ](https://github.com/airavata-courses/Brogrammers/wiki/Research-Links)
 
 ## Team Member Contributions
 
