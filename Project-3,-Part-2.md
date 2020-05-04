@@ -94,8 +94,19 @@ In the application, We observed, our requests to the gateway from the front end 
 * Fault injection is a testing method to introduce errors into your microservice architecture to ensure it can withstand the error conditions.
 
 
+***
 
-We used the istio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
+## Extended Research on Security
+Even though adding authorizations and authentication is a big part of Istios applications to offer,. Given the size and use case of our application  security wasn’t too big of a concern for our project. We still decided to go ahead and implement a few security features mentioned on the Istio documentation. We used the Istio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
+
+### MTLS
+Istio completely shifts the burden of configuring security for each individual service away from developers. Istio supports mutual TLS, which validates the identity of both the client and the server services. Thus we applied a strict policy onto our kubernetes cluster and observed no request being passed since strict mode allows  us to use Istio provisioned certificate for mutual TLS to connect to upstream. This caused our application to fail since we did not apply provisions for this. This [issue]([https://github.com/istio/istio/issues/11075#issuecomment-459773771]) on the Istios GitHub repo inspired us to test out how and why https request fail on a tls configures service gateway. We tested it out and realized that even though HTTPS command is mentioned in the configuration files, our server fails due to SSL error
+
+### Authentication via namespace:
+
+We used a default kubernetes namespace and a duplicate namespaces and tested injecting authorization policies on both in order to allow and deny access to the dedicated namespaces. 
+Thus various security measures can be used to ensure only the authenticated users/and or namespace is able to access the Istios service mesh and configure it. 
+
 
 ## Research and References 
 [Research Links ](https://github.com/airavata-courses/Brogrammers/wiki/Research-Links)
