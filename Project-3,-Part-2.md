@@ -1,8 +1,9 @@
 ## Problem Statement 
-* A Micro-service architecture service serves to solve many issues however it's imperative to dive into the capabilities that a service mesh can offer. Our Problem statement is threefold. Our research included studying intensively about how micro-services can reduce the operational complexity of microservices. 
+* A Micro-service architecture service serves to solve many issues however it's imperative to dive into the capabilities that a service mesh can offer. Our Problem statement is threefold. Our first phase includes 
+studying the implementation of an open source software into our Kubernetes cluster and more generally on how it compares different service mesh's.
 * Secondly, addressing the issues pertaining to our application, more importantly isolating and analyzing the problem through visual representation. 
 * Our third phase included studying our application and applying chaos engineering into its dimensionality. The intent was to help us recognize and learn about how our API Calls responds to failures and find ways to make the entire system more reliable by adding Chaos in the Kubernetes cluster.
-
+In all, we have conducted research pertaining the study  about how micro-services can reduce the operational complexity of micro-services and implemented certain applications within it. 
 **Differences from Initial Problem Statement**: Our [initial problem statement ](https://github.com/airavata-courses/Brogrammers/wiki/Project-3,-Part-1) stated the outcomes of deploying service mesh on our application and did not speak about the actual pressure points faced when deploying a micro-service architecture, research supporting how to fix them and a comparative analysis of technologies. The initial project proposal spoke about comparing service mesh’s and picking the best one. However, simply reading about architecture would not solve our problem. We propose a solution that provides viable statistics onto your application by bench-marking statistics of service meshes. Even though our project proposal has not digressed from the initial plan we have now provides substantiate insights into service mesh deployment and therefore, bolstered our proposal’s cause.
 
 ***
