@@ -10,6 +10,8 @@
 There exist many new open-source services that can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second, etc. Meshery was one of them and we decided to use it in order to compare the analysis of service meshes with observable statistics. 
 After installing Isito onto our Kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
+***
+
 ## Phase 1 - Bench-marking service meshes
 ### Hypothesis:
 There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
@@ -30,6 +32,7 @@ Analysis:
 By using the power of this open source software we were able to virtually deploy both Linkerd and Istios onto our cluster. 
 
 ***
+
 ## Phase 2 - Istio installation, Ingress gateway and dashboard visualizations.
 
 After the initial research through Meshery on the kind of service mesh technology, we decided to go ahead with Istio. Installed [istio](https://istio.io/docs/setup/install/istioctl/), creating an istio-system namespace. Creating ingress gateway and virtual service to access the application from external source, since the cloud provider does not support a in-built Load Balancer. 
