@@ -44,11 +44,11 @@ Meshery also allows one to download a statisical [xml](https://github.com/airava
 
 ## Phase 2 - Istio installation, Ingress gateway and dashboard visualizations.
 
-After the initial research through Meshery on the kind of service mesh technology, we decided to go ahead with Istio. Installed [istio](https://istio.io/docs/setup/install/istioctl/), creating an istio-system namespace. Creating ingress gateway and virtual service to access the application from external source, since the cloud provider does not support a in-built Load Balancer. 
+After the initial research through Meshery on the kind of service mesh technology, we decided to go ahead with Istio. Installed [istio](https://istio.io/docs/setup/install/istioctl/), creating an istio-system namespace and enabling sidecar injection. Creating ingress gateway and virtual service to access the application from external source, since the cloud provider does not support a in-built Load Balancer. 
 
 Access application via ingress gateway on : http://149.165.170.140:32214/
 
-Kiali highlights the network and architectural topology. It helps identify and visualize how your application is connected to further isolate the point of failure. We visualized the different services and their flow, and noted the HTTP traffic inflow and outflow. As shown in the picture below, which helps us isolate the error as well as check up on the health of each of the microservices. Overall, Kiali does offer a good overview of the whole application alongside Service Mesh to identify high level issues and also navigate between services and further drill down to the root cause. 
+Kiali highlights the network and architectural topology. It helps identify and visualize how your application is connected to further isolate the point of failure. We visualized the different services and their flow, noting  the HTTP traffic inflow and outflow. As shown in the picture below, which helps us isolate the error as well as check up on the health of each of the micro-services. Overall, Kiali does offer a good overview of the whole application alongside Service Mesh to identify high level issues and also navigate between services and further drill down to the root cause. 
 
 Kiali Dashboard is accessible on : http://149.165.170.140:31987/kiali 
 
@@ -63,6 +63,11 @@ Prometheus provides a  web-based interface for querying metric values. Below sho
 Grafana provides insights  for analyzing and visualizing different metrics like memory, CPU, disk and I/O utilization over time from the data gathered from Prometheus.
 
 ![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/grafana.png)
+
+### Learning Outcomes
+1. The learning from this phase was to enable istio and working on our application. Specifically when the cloud storage did not support a Load Balancer. 
+2. Enabling Ingress gateway to access application from outside through a nodePort. Connecting the ingress gateway with the virtual service. 
+2. Istio provides varied features such as traffic management, security, policies. We focused on the observational aspect through dashboard visualization. Gathering insights about the point of failures from the metrics and plots.  
 
 ***
 
