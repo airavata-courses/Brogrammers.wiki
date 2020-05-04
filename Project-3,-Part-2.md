@@ -5,11 +5,6 @@
 
 **Differences from Initial Problem Statement**: Our [initial problem statement ](https://github.com/airavata-courses/Brogrammers/wiki/Project-3,-Part-1) stated the outcomes of deploying service mesh on our application and did not speak about the actual pressure points faced when deploying a micro-service architecture, research supporting how to fix them and a comparative analysis of technologies. The initial project proposal spoke about comparing service mesh’s and picking the best one. However, simply reading about architecture would not solve our problem. We propose a solution that provides viable statistics onto your application by bench-marking statistics of service meshes. Even though our project proposal has not digressed from the initial plan we have now provides substantiate insights into service mesh deployment and therefore, bolstered our proposal’s cause.
 
-
-## Methodology 
- 
-After installing Isito onto our Kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
-
 ***
 
 ## Phase 1 - Bench-marking service meshes
@@ -32,7 +27,8 @@ Analysis:
 By using the power of this open source software we were able to virtually deploy both Linkerd and Istios onto our cluster. 
 We were able to provide some statistics using Meshery and generate performance Histograms:
 ![LinkerD](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/LinkerD_Stats.png)
-![https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/Istios_Stats.png](Istios)
+
+![istio](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/Istios_Stats.png)
 ### Analysis
 We compared the performance of Linkerd and Istios on our application 
 Istios proved to produce less time delay and latencies on an average and performed better with an average max throughput of 0.0912 as compared to linkerd’s 0.134.
