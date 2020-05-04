@@ -7,7 +7,7 @@
 
 
 ## Methodology 
-There exist many new open-source services that can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second, etc. Meshery was one of them and we decided to use it in order to compare the analysis of service meshes with observable statistics. 
+ 
 After installing Isito onto our Kubernetes, Kiali and Grafana was used not just to understand the >>>>> 
 
 ***
@@ -33,7 +33,6 @@ By using the power of this open source software we were able to virtually deploy
 We were able to provide some statistics using Meshery and generate performance Histograms:
 ![LinkerD](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/LinkerD_Stats.png)
 ![https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/Istios_Stats.png](Istios)
-
 ### Analysis
 We compared the performance of Linkerd and Istios on our application 
 Istios proved to produce less time delay and latencies on an average and performed better with an average max throughput of 0.0912 as compared to linkerd’s 0.134.
