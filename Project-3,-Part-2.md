@@ -104,8 +104,8 @@ In the application, We observed, our requests to the gateway from the front end 
 
 ### Learning Outcomes 
 
-* With the Implementation of chaos engineering, we can increase the stability of the application
-* Fault injection is a testing method to introduce errors into your microservice architecture to ensure it can withstand the error conditions.
+1. With the Implementation of chaos engineering, we can increase the stability of the application
+2. Fault injection is a testing method to introduce errors into your microservice architecture to ensure it can withstand the error conditions.
 
 
 ***
