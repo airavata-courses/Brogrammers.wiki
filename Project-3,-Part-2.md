@@ -15,13 +15,14 @@ After installing Isito onto our Kubernetes, Kiali and Grafana was used not just 
 There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
 
 Implementation Methodology 
-mplementation: 
 Service mesh 
-1. Go to http://149.165.170.140:31986/  to access our Meshery dashboard 
-2. Go into performance test, choose service mesh 
-3. Add the url http://149.165.170.140:30030 
+1. http://149.165.170.140:31986 Our Meshery dashboard can be configures to add multiple service meshes.
+![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/meshery_dashboard.png)
+2. In the performance test tab,one can choose service mesh  For showing derivable results we considered only Istios and LinkerD
+3. We used the curl command to add http://149.165.170.140:30030 
 4. Add the Time in seconds 
 5. In performance, you can see the result of our applying various service mesh architectures into out kubernetes cluster
+
 Select the ones you'd like to compare and click on the double arrow icon to compare performance results 
 Assess your service mesh configuration against deployment and operational best practices with Meshery's configuration validator.
 
