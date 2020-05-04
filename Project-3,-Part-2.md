@@ -30,7 +30,7 @@ Analysis:
 By using the power of this open source software we were able to virtually deploy both Linkerd and Istios onto our cluster. 
 
 ***
-Phase 2 - Istio installation, Ingress gateway and dashboard visualizations.
+## Phase 2 - Istio installation, Ingress gateway and dashboard visualizations.
 
 After the initial research through Meshery on the kind of service mesh technology, we decided to go ahead with Istio. Installed [istio](https://istio.io/docs/setup/install/istioctl/), creating an istio-system namespace. Creating ingress gateway and virtual service to access the application from external source, since the cloud provider does not support a in-built Load Balancer. 
 
