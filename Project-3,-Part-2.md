@@ -126,6 +126,10 @@ Thus various security measures can be used to ensure only the authenticated user
 [Research Links ](https://github.com/airavata-courses/Brogrammers/wiki/Research-Links)
 
 ## Team Member Contributions
+Contribution by percentage :+1: 
+* Arjun Bhavsar: 33%
+* Ishita Kumar: 33%
+* Kasturi Nikharge: 33%
 
 GitHub Issues
 * Arjun Bhavsar: 45,46,47,48
@@ -133,7 +137,11 @@ GitHub Issues
 * Kasturi Nikharge: 42,43,49,51
 
 GitHub Related Commits 
-* Arjun Bhavsar: 
-* Ishita Kumar: 
-* Kasturi Nikharge: https://github.com/airavata-courses/Brogrammers/commit/6910e0057c24b0bc9b7af1811c3ca06611b4707a https://github.com/airavata-courses/Brogrammers/commit/1e77d0cdbe359ef895f059471d10e809146e6c88
+* Arjun Bhavsar: 426e795c10bcaeb178e053c8c9a27957ac676593, 431e5fcdc3514094607d3dd42c2ee5700d0766a5, Aee6c9aa9454b82e723d97c683e250b1ef85bc2f, 426e795c10bcaeb178e053c8c9a27957ac676593,78bc132446407482ca13d730d559bc748fe175e8,  ec334d3fd055d5a74b036b95ee876aa3528512a1
+
+* Ishita Kumar: 0e11667fe8ebdb35e10eb0c3e94368c457489ff0, 43c3a3089424b200fbc7bff30b8e119115912926
+,acb2d1f17f3eba6e606a12bbf08beb7914f11897,b31e1e94663423e947f1d946dad35354a5292816
+
+
+* Kasturi Nikharge: 6910e0057c24b0bc9b7af1811c3ca06611b4707a, 1e77d0cdbe359ef895f059471d10e809146e6c88
 
