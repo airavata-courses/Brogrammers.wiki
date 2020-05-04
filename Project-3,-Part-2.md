@@ -36,7 +36,7 @@ Meshery also allows one to download a statisical [xml](https://github.com/airava
 
 ### Learning Outcomes
 1. Meshery or a similar software can be successfully used inside a cluster for users to derive important statistics regarding different types of service mesh’s.  
-2.A real time application like this is much more explicitly defined than simple comparing the broad term advantages and disadvantages of each service mesh.   
+2. A real time application like this is much more explicitly defined than simple comparing the broad term advantages and disadvantages of each service mesh.   
 3. One can test their service mesh by increasing the number of hits and requests per seconds and the total time an application workload is hit. 
 
 
