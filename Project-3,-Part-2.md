@@ -40,6 +40,7 @@ Kiali Dashboard is accessible on : http://149.165.170.140:31987/kiali
 Username : admin Password : admin
 
 Prometheus helps to gen
+https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/prometheus.png
 
 Grafana provides insights  for analyzing and visualizing different metrics like memory, CPU, disk and I/O utilization. 
 
