@@ -37,13 +37,13 @@ Access application via ingress gateway on : http://149.165.170.140:32214/
 Kiali highlights the network and architectural topology. It helps identify and visualize how your application is connected to further isolate the point of failure. We visualized the different services and their flow, and noted the HTTP traffic inflow and outflow. As shown in the picture below, which helps us isolate the error as well as check up on the health of each of the microservices. Overall, Kiali does offer a good overview of the whole application alongside Service Mesh to identify high level issues and also navigate between services and further drill down to the root cause. 
 Kiali Dashboard is accessible on : http://149.165.170.140:31987/kiali 
 Username : admin Password : admin
-![Dashboard] (https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/kiali.png)
+![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/kiali.png)
 
 Prometheus provides a  web-based interface for querying metric values. Below shows the latency querying metric for the application. 
-![Dashboard] (https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/prometheus.png)
+![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/prometheus.png)
 
 Grafana provides insights  for analyzing and visualizing different metrics like memory, CPU, disk and I/O utilization over time from the data gathered from Prometheus.
-![Dashboard] (https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/grafana.png)
+![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/grafana.png)
 
 ***
 
