@@ -10,22 +10,22 @@ In all, we have conducted research pertaining the study  about how micro-service
 
 ## Phase 1 - Bench-marking service meshes
 ### Hypothesis:
-There exist many new open source services which can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
+There exist many new open-source services that can interactively interpret the various capabilities service meshes had to offer in terms of throughput, requests per second etc. Meshery was one of them and we decided to use it in order to compare analysis of service meshes with observable statistics. 
 
 Implementation Methodology 
 Service mesh 
-1. http://149.165.170.140:31986 Our Meshery dashboard can be configures to add multiple service meshes.
+1. http://149.165.170.140:31986 Our Meshery dashboard can be configured to add multiple service meshes.
 ![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/meshery_dashboard.png)
-2. In the performance test tab,one can choose service mesh  For showing derivable results we considered only Istios and LinkerD
+2. In the performance test tab, one can choose service mesh  For showing derivable results we considered only Istios and LinkerD
 3. We used the curl command to add http://149.165.170.140:30030 
 4. Add the Time in seconds 
-5. In performance, you can see the result of our applying various service mesh architectures into out kubernetes cluster
+5. In performance, you can see the result of our applying various service mesh architectures into out Kubernetes cluster
 
 Select the ones you'd like to compare and click on the double arrow icon to compare performance results 
 Assess your service mesh configuration against deployment and operational best practices with Meshery's configuration validator.
 
 Analysis: 
-By using the power of this open source software we were able to virtually deploy both Linkerd and Istios onto our cluster. 
+By using the power of this open-source software we were able to virtually deploy both Linkerd and Istios onto our cluster. 
 We were able to provide some statistics using Meshery and generate performance Histograms:
 ![LinkerD](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/LinkerD_Stats.png)
 
@@ -33,11 +33,11 @@ We were able to provide some statistics using Meshery and generate performance H
 ### Analysis
 We compared the performance of Linkerd and Istios on our application 
 Istios proved to produce less time delay and latencies on an average and performed better with an average max throughput of 0.0912 as compared to linkerd’s 0.134.
-Meshery also allows one to download a statisical [xml](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/Istios_Stats.png) format to parse the data and add it to any external graphs needed. 
+Meshery also allows one to download a statistical [xml](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/Istios_Stats.png) format to parse the data and add it to any external graphs needed. 
 
 ### Learning Outcomes
-1. Meshery or a similar software can be successfully used inside a cluster for users to derive important statistics regarding different types of service mesh’s.  
-2. A real time application like this is much more explicitly defined than simple comparing the broad term advantages and disadvantages of each service mesh.   
+1. Meshery or similar software can be successfully used inside a cluster for users to derive important statistics regarding different types of service mesh’s.  
+2. A real-time application like this is much more explicitly defined than simply comparing the broad term advantages and disadvantages of each service mesh.   
 3. One can test their service mesh by increasing the number of hits and requests per seconds and the total time an application workload is hit. 
 
 
@@ -45,15 +45,15 @@ Meshery also allows one to download a statisical [xml](https://github.com/airava
 
 ## Phase 2 - Istio installation, Ingress gateway and dashboard visualizations.
 
-After the initial research through Meshery on the kind of service mesh technology, we decided to go ahead with Istio. Installed [istio](https://istio.io/docs/setup/install/istioctl/), creating an istio-system namespace and enabling sidecar injection. Creating ingress gateway and virtual service to access the application from external source, since the cloud provider does not support a in-built Load Balancer. 
+After the initial research through Meshery on the kind of service mesh technology, we decided to go ahead with Istio. Installed [istio](https://istio.io/docs/setup/install/istioctl/), creating an istio-system namespace and enabling sidecar injection. Creating ingress gateway and virtual service to access the application from an external source, since the cloud provider does not support an in-built Load Balancer. 
 
-Access application via ingress gateway on : http://149.165.170.140:32214/
+Access application via ingress gateway on http://149.165.170.140:32214/
 
-Kiali highlights the network and architectural topology. It helps identify and visualize how your application is connected to further isolate the point of failure. We visualized the different services and their flow, noting  the HTTP traffic inflow and outflow. As shown in the picture below, which helps us isolate the error as well as check up on the health of each of the micro-services. Overall, Kiali does offer a good overview of the whole application alongside Service Mesh to identify high level issues and also navigate between services and further drill down to the root cause. 
+Kiali highlights the network and architectural topology. It helps identify and visualize how your application is connected to further isolate the point of failure. We visualized the different services and their flow, noting the HTTP traffic inflow and outflow. As shown in the picture below, which helps us isolate the error as well as check up on the health of each of the micro-services. Overall, Kiali does offer a good overview of the whole application alongside Service Mesh to identify high-level issues and also navigate between services and further drill down to the root cause. 
 
-Kiali Dashboard is accessible on : http://149.165.170.140:31987/kiali 
+Kiali Dashboard is accessible on http://149.165.170.140:31987/kiali 
 
-Username : admin Password : admin
+Username: admin Password: admin
 
 ![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/kiali.png)
 
@@ -61,13 +61,13 @@ Prometheus provides a  web-based interface for querying metric values. Below sho
 
 ![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/prometheus.png)
 
-Grafana provides insights  for analyzing and visualizing different metrics like memory, CPU, disk and I/O utilization over time from the data gathered from Prometheus.
+Grafana provides insights for analyzing and visualizing different metrics like memory, CPU, disk, and I/O utilization over time from the data gathered from Prometheus.
 
 ![Dashboard](https://github.com/airavata-courses/Brogrammers/blob/master/Project3_Images/grafana.png)
 
 ### Learning Outcomes
 1. The learning from this phase was to enable istio and working on our application. Specifically when the cloud storage did not support a Load Balancer. 
-2. Enabling Ingress gateway to access application from outside through a nodePort. Connecting the ingress gateway with the virtual service. 
+2. Enabling the Ingress gateway to access the application from outside through a nodePort. Connecting the ingress gateway with the virtual service. 
 2. Istio provides varied features such as traffic management, security, policies. We focused on the observational aspect through dashboard visualization. Gathering insights about the point of failures from the metrics and plots.  
 
 ***
@@ -115,11 +115,11 @@ In the application, We observed, our requests to the gateway from the front end 
 Even though adding authorizations and authentication is a big part of Istios applications to offer,. Given the size and use case of our application  security wasn’t too big of a concern for our project. We still decided to go ahead and implement a few security features mentioned on the Istio documentation. We used the Istio documentation to try out various authentication mechanisms to understand which could make our application more stable and derived various challenges situated with adding mlts authorization. 
 
 ### MTLS
-Istio completely shifts the burden of configuring security for each individual service away from developers. Istio supports mutual TLS, which validates the identity of both the client and the server services. Thus we applied a strict policy onto our kubernetes cluster and observed no request being passed since strict mode allows  us to use Istio provisioned certificate for mutual TLS to connect to upstream. This caused our application to fail since we did not apply provisions for this. This [issue]([https://github.com/istio/istio/issues/11075#issuecomment-459773771]) on the Istios GitHub repo inspired us to test out how and why https request fail on a tls configures service gateway. We tested it out and realized that even though HTTPS command is mentioned in the configuration files, our server fails due to SSL error
+Istio completely shifts the burden of configuring security for each individual service away from developers. Istio supports mutual TLS, which validates the identity of both the client and the server services. Thus we applied a strict policy onto our Kubernetes cluster and observed no request being passed since strict mode allows us to use Istio provisioned certificate for mutual TLS to connect to upstream. This caused our application to fail since we did not apply provisions for this. This [issue]([https://github.com/istio/istio/issues/11075#issuecomment-459773771]) on the Istios GitHub repo inspired us to test out how and why https request fails on a tls configures service gateway. We tested it out and realized that even though HTTPS command is mentioned in the configuration files, our server fails due to SSL error
 
 ### Authentication via namespace:
 
-We used a default kubernetes namespace and a duplicate namespaces and tested injecting authorization policies on both in order to allow and deny access to the dedicated namespaces. 
+We used a default Kubernetes namespace and duplicate namespaces and tested injecting authorization policies on both in order to allow and deny access to the dedicated namespaces. 
 Thus various security measures can be used to ensure only the authenticated users/and or namespace is able to access the Istios service mesh and configure it. 
 
 
