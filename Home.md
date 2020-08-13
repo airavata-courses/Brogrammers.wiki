@@ -10,9 +10,9 @@ The following links provide more context to what our project aims at, and the va
 
 [Milestone 2](https://github.com/airavata-courses/Brogrammers/wiki/Assignment-2) 
 
-[Milestone 3 - i](https://github.com/airavata-courses/Brogrammers/wiki/Milestone-3,-Part-1)
+[Milestone 3 - Part 1](https://github.com/airavata-courses/Brogrammers/wiki/Milestone-3,-Part-1)
 
-[Milestone 3 - ii](https://github.com/airavata-courses/Brogrammers/wiki/Milestone-3,-Part-2)
+[Milestone 3 - Part 2](https://github.com/airavata-courses/Brogrammers/wiki/Milestone-3,-Part-2)
 
 # Questions? Talk to us!
 We welcome questions and contributions!
